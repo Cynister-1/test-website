@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--bg:#090910;--panel:#12121d;--text:#f5f4fb;--muted:#a4a2b5;--purple:#a875ff;--cyan:#48e4e0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif}
+a{color:inherit;text-decoration:none}
+.site-header{height:82px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;position:relative;z-index:5;background:#090910dd}
+.logo{font:700 1.6rem 'Space Grotesk',sans-serif;letter-spacing:.08em}
+.logo span{color:var(--cyan)}
+nav{display:flex;gap:34px}
+nav a{color:var(--muted);font-size:.92rem;transition:color .2s ease}
+nav a:hover{color:var(--cyan)}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:13px;padding:15px 23px;border-radius:8px;background:linear-gradient(110deg,#9662f4,#6f79ef);color:white;font-weight:700;border:1px solid #ffffff22;box-shadow:0 8px 25px #8c5aff25;transition:transform .22s ease,box-shadow .22s ease,filter .22s ease}
+.button:hover{transform:translateY(-5px);box-shadow:0 14px 30px #8c5aff55;filter:brightness(1.12)}
+.button:active{transform:translateY(-1px) scale(.98)}
+.button-small{padding:11px 18px;font-size:.88rem}
+.button-outline{background:transparent;box-shadow:none;border-color:#ffffff35}
+.button-outline:hover{background:#ffffff0d;box-shadow:0 12px 24px #0006}
+.hero{min-height:660px;padding:120px 8% 90px;position:relative;overflow:hidden;display:flex;align-items:center}
+.hero-glow{position:absolute;width:560px;height:560px;right:4%;top:3%;border-radius:50%;background:radial-gradient(circle,#7e49d936 0%,#3d9dba12 42%,transparent 70%);filter:blur(8px);pointer-events:none}
+.hero-content{position:relative;z-index:1;max-width:700px}
+.eyebrow{color:var(--cyan);font-size:.75rem;letter-spacing:.2em;font-weight:700}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif}
+h1{font-size:clamp(3.5rem,8vw,7rem);line-height:.98;letter-spacing:-.065em;margin:23px 0}
+h1 span,h2 span{background:linear-gradient(90deg,var(--purple),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy{color:var(--muted);max-width:480px;line-height:1.8;font-size:1.05rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero-tag{position:absolute;bottom:38px;right:8%;color:#777589;font-size:.68rem;letter-spacing:.14em}
+.status-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--cyan);margin-right:9px;box-shadow:0 0 12px var(--cyan)}
+.section{padding:100px 8%}
+.games{background:#0e0e17}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:42px}
+h2{font-size:clamp(2.3rem,5vw,4rem);letter-spacing:-.05em;line-height:1.05;margin:14px 0 0}
+.section-heading>p,.game-card p,.about-copy{color:var(--muted);line-height:1.7}
+.game-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.game-card{background:var(--panel);padding:22px;border:1px solid #ffffff12;border-radius:13px;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.game-card:hover{transform:translateY(-7px);border-color:#a875ff77;box-shadow:0 18px 45px #0005}
+.card-number{font-size:.68rem;letter-spacing:.14em;color:#89869e}
+.card-art{height:170px;margin:20px 0;border-radius:8px;display:grid;place-items:center;overflow:hidden}
+.card-art span{font-size:5rem;text-shadow:0 0 35px currentColor}
+.art-one{background:radial-gradient(circle at 50% 50%,#9d5dff88,#43246d 55%,#1b1730);color:#e5cfff}
+.art-two{background:radial-gradient(circle at 50% 50%,#49dce688,#164b68 55%,#101d32);color:#b5ffff}
+.art-three{background:radial-gradient(circle at 50% 50%,#f17cb588,#682c66 55%,#25152d);color:#ffd2f0}
+.game-card h3{font-size:1.5rem;margin:0 0 8px}
+.game-card p{min-height:52px;font-size:.9rem}
+.text-link{display:inline-flex;gap:10px;color:var(--cyan);font-weight:700;font-size:.88rem;margin-top:12px;transition:gap .2s ease}
+.text-link:hover{gap:16px}
+.about{text-align:center;padding-top:125px;padding-bottom:130px}
+.about h2{margin-bottom:20px}
+.about-copy{max-width:560px;margin:0 auto 30px}
+footer{border-top:1px solid #ffffff12;padding:28px 8%;display:flex;justify-content:space-between;align-items:center;gap:20px}
+footer p{color:#777589;font-size:.8rem}
+@media(max-width:760px){.site-header{padding:0 5%}nav{gap:15px}nav a{font-size:.8rem}.site-header>.button{display:none}.hero{min-height:600px;padding:90px 6%}.hero-tag{right:6%;font-size:.57rem}.section{padding:75px 6%}.section-heading{align-items:start;flex-direction:column}.game-grid{grid-template-columns:1fr}.card-art{height:145px}footer{padding:25px 6%;flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
